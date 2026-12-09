@@ -1,0 +1,40 @@
+{
+ "tarefa": "tipo",
+ "backbone": "mobilenet_v3",
+ "backbone_nome": "MobileNetV3-Large",
+ "lado": 224,
+ "redimensionamento": "conservar proporción con marxes brancas (PIL ImageOps.pad, fondo branco)",
+ "preprocesado": "dentro do modelo; entrada: RGB 0-255",
+ "classes": [
+  "Vestidos",
+  "Abrigos e casacas",
+  "Traxes e conxuntos",
+  "Camisas e blusas",
+  "Zapatos",
+  "Complementos"
+ ],
+ "cabeza": {
+  "unidades": 128,
+  "dropout": 0.5,
+  "lr": 0.0005,
+  "batch": 128,
+  "activacion": "swish",
+  "l2": 0.001
+ },
+ "balanceo": "nengun",
+ "metricas_teste": {
+  "accuracy": 0.9003359462486002,
+  "precision_macro": 0.8491194066567443,
+  "recall_macro": 0.8110034183625682,
+  "f1_macro": 0.8275323719158445,
+  "auc_macro": 0.9783337441170774
+ },
+ "versions": {
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "numpy": "2.5.4",
+  "PIL": "12.3.0",
+  "python": "3.12.8"
+ },
+ "data": "2026-12-09"
+}
